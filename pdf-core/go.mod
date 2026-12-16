@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/piprate/json-gold v0.8.0
+	github.com/piprate/json-gold v0.9.1
 	github.com/tggo/goRDFlib v0.1.11
 	gopkg.in/yaml.v3 v3.0.1
 )
