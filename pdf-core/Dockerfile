@@ -1,5 +1,5 @@
 # Stage 1: generate ontology artefacts via the project Makefile
-FROM python:3.12-slim AS docs-builder
+FROM python:3.15-slim AS docs-builder
 RUN apt-get update && apt-get install -y --no-install-recommends make && rm -rf /var/lib/apt/lists/*
 WORKDIR /repo
 COPY docs/ docs/
