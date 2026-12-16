@@ -44,7 +44,7 @@
     "rdfxml-streaming-parser": "^3.2.0",
     "shacl-engine": "^1.1.2",
     "uuid": "^13.0.2",
-    "vue": "^3.5.32",
+    "vue": "^3.5.47",
     "vue-router": "^5.0.4"
   },
   "devDependencies": {
