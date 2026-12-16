@@ -51,7 +51,7 @@ jobs:
           echo "After:"; df -h /
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
@@ -248,7 +248,7 @@ jobs:
           echo "After:"; df -h /
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
@@ -376,7 +376,7 @@ jobs:
           echo "After:"; df -h /
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
