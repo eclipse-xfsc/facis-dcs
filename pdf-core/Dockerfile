@@ -15,7 +15,7 @@ COPY pdf-core/ .
 COPY --from=docs-builder /repo/pdf-core/docs/ docs/
 RUN CGO_ENABLED=0 go build -o dcspdfcore .
 
-FROM alpine:3.20
+FROM alpine:3.24
 # Fixed numeric UID/GID: the Helm chart runs the pod as this user with
 # runAsNonRoot (values.yaml, pdfCore.podSecurityContext).
 RUN addgroup -S -g 10001 app && adduser -S -u 10001 -G app app
