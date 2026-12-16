@@ -60,7 +60,7 @@
     "@vue/test-utils": "^2.4.11",
     "@vue/tsconfig": "^0.8.1",
     "autoprefixer": "^10.4.27",
-    "daisyui": "^5.5.23",
+    "daisyui": "^5.8.3",
     "eslint": "^10.4.0",
     "eslint-plugin-simple-import-sort": "^13.0.0",
     "eslint-plugin-vue": "~10.9.1",
